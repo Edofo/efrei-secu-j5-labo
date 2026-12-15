@@ -1,0 +1,17 @@
+{
+  "name": "boutique-semgrep",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Exercice J5 : mini-boutique VOLONTAIREMENT vulnérable, à analyser avec Semgrep. Ne pas déployer.",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}
